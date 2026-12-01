@@ -14,7 +14,7 @@
 # ---- stage 1: compile the static site with a pinned Hugo -------------------
 # Base images are pinned by digest (multi-arch index), not just by tag; Dependabot
 # (.github/dependabot.yml, docker ecosystem) proposes digest bumps.
-FROM debian:bookworm-slim@sha256:99c0b25c46d0214d5a2091092e7908907dcaecd6a962cde0ac700acee222b6f3 AS build
+FROM debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e AS build
 
 # Extended edition (safe default even without SCSS). Pin version + checksums.
 ARG HUGO_VERSION=0.165.0
