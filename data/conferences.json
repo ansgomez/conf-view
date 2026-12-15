@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-15",
   "conferences": [
     {
       "id": "wons",
@@ -40,7 +40,7 @@
     {
       "id": "sensys",
       "name": "SenSys",
-      "full_name": "ACM/IEEE Conference on Embedded Artificial Intelligence and Sensing Systems",
+      "full_name": "ACM/IEEE Conference on Embedded Artificial Intelligence and Sensing Systems (merged with IPSN and IoTDI since 2026)",
       "edition_year": 2027,
       "location": "Boulder, CO, USA",
       "region": "Non-Europe",
@@ -60,15 +60,15 @@
       "name": "MobiCom",
       "full_name": "ACM International Conference on Mobile Computing and Networking",
       "edition_year": 2027,
-      "location": "TBD",
-      "region": "TBD",
+      "location": "Athens, Greece",
+      "region": "Europe",
       "tier": "A",
       "topics": ["mobile computing", "low power wireless networking", "internet of things"],
       "url_template": "https://www.sigmobile.org/mobicom/",
       "sources": ["https://www.sigmobile.org/mobicom/2027/cfp.html", "https://www.sigmobile.org/mobicom/2027/", "https://www.sigmobile.org/mobicom/"],
       "stages": {
-        "submission":   { "date": "2026-09-02", "status": "confirmed" },
-        "notification": { "date": "2026-10-23", "status": "confirmed" },
+        "submission":   { "date": "2027-03-12", "status": "estimated" },
+        "notification": { "date": "2027-06-28", "status": "estimated" },
         "camera_ready": { "date": "2027-08-31", "status": "estimated" }
       },
       "conference": { "start": "2027-10-18", "end": "2027-10-22", "status": "confirmed" }
@@ -603,11 +603,11 @@
       "url_template": "https://imwut.acm.org/",
       "sources": ["https://sigchi.org/events/ubicomp-2027/", "https://imwut.acm.org/"],
       "stages": {
-        "submission":   { "date": "2026-11-15", "status": "estimated" },
-        "notification": { "date": "2027-02-01", "status": "estimated" },
-        "camera_ready": { "date": "2027-03-01", "status": "estimated" }
+        "submission":   { "date": "2027-02-01", "status": "estimated" },
+        "notification": { "date": "2027-04-15", "status": "estimated" },
+        "camera_ready": { "date": "2027-05-15", "status": "estimated" }
       },
-      "conference": { "start": "2027-10-03", "end": "2027-10-07", "status": "estimated" }
+      "conference": { "start": "2027-10-03", "end": "2027-10-07", "status": "confirmed" }
     },
     {
       "id": "icdcs",
@@ -680,6 +680,60 @@
         "camera_ready": { "date": "2028-01-15", "status": "estimated" }
       },
       "conference": { "start": "2028-03-13", "end": "2028-03-17", "status": "estimated" }
+    },
+    {
+      "id": "nsdi",
+      "name": "NSDI",
+      "full_name": "USENIX Symposium on Networked Systems Design and Implementation",
+      "edition_year": 2028,
+      "location": "TBD",
+      "region": "TBD",
+      "tier": "A",
+      "topics": ["networked systems", "internet of things", "mobile computing"],
+      "url_template": "https://www.usenix.org/conference/nsdi28",
+      "sources": ["https://www.usenix.org/conference/nsdi28/call-for-papers", "https://www.usenix.org/conference/nsdi28"],
+      "stages": {
+        "submission":   { "date": "2027-04-22", "status": "estimated" },
+        "notification": { "date": "2027-07-22", "status": "estimated" },
+        "camera_ready": { "date": "2027-10-19", "status": "estimated" }
+      },
+      "conference": { "start": "2028-05-08", "end": "2028-05-10", "status": "estimated" }
+    },
+    {
+      "id": "eurosys",
+      "name": "EuroSys",
+      "full_name": "European Conference on Computer Systems",
+      "edition_year": 2028,
+      "location": "TBD",
+      "region": "TBD",
+      "tier": "A",
+      "topics": ["operating systems", "parallel computing", "networked systems"],
+      "url_template": "https://{year}.eurosys.org/cfp.html",
+      "sources": ["https://2028.eurosys.org/", "https://www.eurosys.org/"],
+      "stages": {
+        "submission":   { "date": "2027-05-13", "status": "estimated" },
+        "notification": { "date": "2027-08-20", "status": "estimated" },
+        "camera_ready": { "date": "2027-09-24", "status": "estimated" }
+      },
+      "conference": { "start": "2028-04-17", "end": "2028-04-20", "status": "estimated" }
+    },
+    {
+      "id": "asplos",
+      "name": "ASPLOS",
+      "full_name": "ACM International Conference on Architectural Support for Programming Languages and Operating Systems",
+      "edition_year": 2028,
+      "location": "TBD",
+      "region": "TBD",
+      "tier": "A",
+      "topics": ["computer architecture", "operating systems", "parallel computing"],
+      "url_template": "https://www.asplos-conference.org/asplos{year}/cfp/",
+      "sources": ["https://www.asplos-conference.org/asplos2028/", "https://www.asplos-conference.org/"],
+      "stages": {
+        "submission":   { "date": "2027-04-15", "status": "estimated" },
+        "notification": { "date": "2027-07-26", "status": "estimated" },
+        "camera_ready": { "date": "2027-09-06", "status": "estimated" }
+      },
+      "conference": { "start": "2028-04-10", "end": "2028-04-14", "status": "estimated" }
     }
   ]
 }
